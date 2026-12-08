@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeedFlow 阅读库</title>
+  <link rel="stylesheet" href="./reader.css">
+  <script defer src="./reader.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="brand">FeedFlow <span>阅读库</span></a>
+    <time id="snapshot-date"></time>
+  </header>
+  <main>
+    <section id="library" aria-labelledby="library-title">
+      <h1 id="library-title">内容库</h1>
+      <div class="filters">
+        <label>搜索<input id="query" type="search" placeholder="标题、作者或议题"></label>
+        <label>议题<select id="topic"><option value="">全部议题</option></select></label>
+      </div>
+      <p id="matches" class="muted" aria-live="polite"></p>
+      <ol id="entries" class="entries"></ol>
+    </section>
+    <article id="article" hidden></article>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
